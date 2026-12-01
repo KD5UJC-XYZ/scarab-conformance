@@ -5,10 +5,10 @@ lists every case those reports do not meet, by scenario, with what is known abou
 tracked. Unlike `README.md`, it is written by hand, and it is brought up to date when reports are published;
 a case leaves the page when a report meets it.
 
-As of the reports of Scarab [`5adbb7e95`](https://github.com/KD5UJC-XYZ/scarab/commit/5adbb7e9594f67bf29aea69a07b8d19346d5addd),
-published 2026-11-26.
+As of the reports of Scarab [`fb043f9c5`](https://github.com/KD5UJC-XYZ/scarab/commit/fb043f9c5141e6bcffc4dea43cc057750d566814),
+published 2026-12-01.
 
-## uplc-turbo: 4 of 3,997 programs
+## uplc-turbo: 1 of 3,997 programs
 
 Measured on a GitHub-hosted runner with an Intel Xeon 6975P-C, with 3 CPUs and 8 GB given to the container.
 
@@ -21,16 +21,16 @@ One defect:
 It is missed in every run, on every machine, by the same margin. Its cost is in arbitrary-precision integer
 arithmetic.
 
-Programs at the CPU limit. The other three programs this report misses are over on CPU time alone, at 2.05
-to 2.20 times budget, where the limit is two times. Which programs these are changes from report to report:
-across eight runs on this CPU (2026-11-25 and 26) a report met between 3,992 and 3,995 programs, each
-missing one to four programs on CPU time alone at 2.0 to 2.9 times budget, and not the same ones. They are
-programs Scarab evaluates in about twice their budget, which a run's variation puts on either side of the
-limit, so they are described here and not listed.
+No other program is missed. Reports before Scarab `fb043f9c5` also missed one to four programs on CPU time
+alone, at 2.0 to 2.9 times budget and not the same ones from report to report. Two changes to the evaluator
+([scarab#1582](https://github.com/KD5UJC-XYZ/scarab/issues/1582)) took the corpus to about 0.43 of the time it
+took before, the program above aside: in this report the median program takes 0.44 of its budget and the 99th
+percentile 0.94, so that a run's variation no longer reaches the limit of two times.
 
-The score depends on the CPU that measured it. One run on an Intel Xeon Platinum 8370C met 3,857 programs,
-139 of them over on CPU time alone. Reports are published only from the CPU named above, and each report's
-provenance names the CPU it was written on.
+The score depends on the CPU that measured it, less than it did. Runs of this evaluator on 2026-12-01 on an
+AMD EPYC 9V74 and on an Intel Xeon Platinum 8370C each met 3,995 programs, where a report of the evaluator
+before these changes met 3,857 on that Xeon. Reports are published only from the CPU named above, and each
+report's provenance names the CPU it was written on.
 
 Memory: 3,996 of 3,997 programs are within the memory limit, in every run.
 
