@@ -40,8 +40,14 @@ Memory: 3,996 of 3,997 programs are within the memory limit, in every run.
 |---|---|---|---|
 | `term_constr_constr_07_v3` (Plutus V3, protocol 11.0) | parse/decode error | evaluation failure | [scarab#1474](https://github.com/KD5UJC-XYZ/scarab/issues/1474) |
 
-The program is a constructor whose tag is the largest 64-bit word. The cause is not yet established: the
-issue records that the upstream corpus's own expectation for the program is a third answer.
+This is not a difference from the reference, as far as Scarab's own check goes
+([scarab#1474](https://github.com/KD5UJC-XYZ/scarab/issues/1474#issuecomment-7300207419)). In the site's corpus the
+vector's text is `(program 1.1.0 (constr -5 (con integer 1) (error)))`, which a parser refuses, and the `.flat`
+beside it (`0101008fbffffffffffffffff01a400561`) is a different program: a negative tag has no Flat encoding, and
+those bytes decode to the same fields under tag 2^64−5. Run through plutus-ledger-api 1.70.0.0 and 1.71.0.0 as a
+script of Plutus V3 at protocol 11, they are admitted and then fail in evaluation, on `(error)`. Scarab reads the
+`.flat`, as the scenario prescribes, and reports that. Upstream removed this test when it added `.flat` files
+(plutus #7853). Whether the vector leaves the site's corpus or its expectation changes is with the site.
 
 ## cbor-decoding, Conway: 121 of 43,434 samples
 
