@@ -58,8 +58,16 @@ script of Plutus V3 at protocol 11, they are admitted and then fail in evaluatio
 | `header_body` | 497 | 23 |
 | `auxiliary_data` | 437 | 14 |
 
-Every other rule of the dataset matches on all its samples. The causes have not been looked into; that
-starts in [scarab#1476](https://github.com/KD5UJC-XYZ/scarab/issues/1476).
+Every other rule of the dataset matches on all its samples.
+
+The two auxiliary-data rules (64 samples) are not a difference from the reference
+([scarab#1476](https://github.com/KD5UJC-XYZ/scarab/issues/1476#issuecomment-7300518614)). Each of these samples writes
+the outer list of the record `[metadata, scripts]` with an indefinite length, which the ledger's production
+decoder refuses below protocol version 12 ("Excess terms in array"): all 64 were run through the decoder of
+cardano-node 11.1.3's ledger packages and refused, and accepted once that list is definite. The dataset marks them
+valid by a decoder of the ledger's test library, which no node runs. Scarab refuses them as the node does.
+
+The `header` and `header_body` rules (57 samples) have not been classified here.
 
 ## cbor-decoding, Dijkstra: 1,128 of 40,437 samples
 
