@@ -4,7 +4,7 @@
   "era": null,
   "scarab": {
     "repository": "KD5UJC-XYZ/scarab",
-    "commit": "5adbb7e9594f67bf29aea69a07b8d19346d5addd",
+    "commit": "fb043f9c5141e6bcffc4dea43cc057750d566814",
     "dirty": false
   },
   "tool": {
@@ -18,7 +18,9 @@
       "-Xss8m",
       "-Xmx4g",
       "--enable-native-access=ALL-UNNAMED",
-      "--sun-misc-unsafe-memory-access=allow"
+      "--sun-misc-unsafe-memory-access=allow",
+      "-XX:+UnlockDiagnosticVMOptions",
+      "-XX:-ReduceAllocationMerges"
     ],
     "exit_status": 0
   },
@@ -41,13 +43,13 @@
   ],
   "environment": {
     "image": "scarab-jdk:local",
-    "image_id": "sha256:fadc4c1ac27feceb10ff739ddad26299e64a0acbb4cab0987916b5ca25e17adb",
+    "image_id": "sha256:e56bd3b2438f9f97cb976a12a45245459ae2768769ff3f17a200b9d992564d23",
     "java": "openjdk version \"25.0.4.1\" 2026-08-18 LTS",
     "docker": "28.0.4",
     "python": "3.12.3",
     "runner": "github-actions",
     "cpu": {
-      "model": "AMD EPYC 7763 64-Core Processor",
+      "model": "AMD EPYC 9V74 80-Core Processor",
       "logical_cpus": 4,
       "available_cpus": 3,
       "quota_cpus": 3.0
@@ -58,12 +60,12 @@
     }
   },
   "timings_seconds": {
-    "build": 475.8,
-    "fetch": 2.0,
-    "run": 4.4
+    "build": 414.2,
+    "fetch": 1.4,
+    "run": 3.3
   },
-  "started_at": "2026-11-26T01:56:22Z",
-  "finished_at": "2026-11-26T01:56:29Z",
+  "started_at": "2026-12-01T03:14:36Z",
+  "finished_at": "2026-12-01T03:14:41Z",
   "validation": {
     "schema": "scenarios/uplc-conformance/schema.json",
     "site_commit": "628006278309c02a1c3e49dce00e43595d925c2e",
@@ -72,9 +74,9 @@
     "entries": 1064,
     "valid": true
   },
-  "report": "scarab-20261126-uplc-conformance.json.gz",
-  "sha256": "c1e3cd0cac0e7c088a2bdb2a26cbcd0567d903d196272e52d5ee74fcd997d2a8",
+  "report": "scarab-20261201-uplc-conformance.json.gz",
+  "sha256": "cce88e7d996429175f64b121d59167e69e76ef4c08fa009ed86965d4afe10676",
   "bytes": 23249,
-  "json_sha256": "7d38d4c61595fa362944a775668b63627c99b31359244a94564e9cc6ca7dc559",
-  "generated_at": "2026-11-26T01:56:29.301673Z"
+  "json_sha256": "46ba7dfd3d11f82e5e9faf90c930638b1f5e5f8bbfcc2e7ab9a5391c60422548",
+  "generated_at": "2026-12-01T03:14:41.419529Z"
 }

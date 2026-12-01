@@ -4,7 +4,7 @@
   "era": null,
   "scarab": {
     "repository": "KD5UJC-XYZ/scarab",
-    "commit": "5adbb7e9594f67bf29aea69a07b8d19346d5addd",
+    "commit": "fb043f9c5141e6bcffc4dea43cc057750d566814",
     "dirty": false
   },
   "tool": {
@@ -17,7 +17,9 @@
       "-Xms4g",
       "-Xmx4g",
       "--enable-native-access=ALL-UNNAMED",
-      "--sun-misc-unsafe-memory-access=allow"
+      "--sun-misc-unsafe-memory-access=allow",
+      "-XX:+UnlockDiagnosticVMOptions",
+      "-XX:-ReduceAllocationMerges"
     ],
     "exit_status": 0
   },
@@ -40,7 +42,7 @@
   ],
   "environment": {
     "image": "scarab-jdk:local",
-    "image_id": "sha256:0b48898aa224f58b862b89e08077367204d4835ed3bef257fd7b75fc0e8c4d41",
+    "image_id": "sha256:8877866a11c473a35043b545d47b09da2ebb1b571c79305840f3cc1de0ce8491",
     "java": "openjdk version \"25.0.4.1\" 2026-08-18 LTS",
     "docker": "28.0.4",
     "python": "3.12.3",
@@ -57,12 +59,12 @@
     }
   },
   "timings_seconds": {
-    "build": 351.0,
+    "build": 361.9,
     "fetch": 1.8,
-    "run": 91.3
+    "run": 57.0
   },
-  "started_at": "2026-11-26T01:54:21Z",
-  "finished_at": "2026-11-26T01:55:55Z",
+  "started_at": "2026-12-01T03:13:52Z",
+  "finished_at": "2026-12-01T03:14:50Z",
   "validation": {
     "schema": "scenarios/uplc-turbo/schema.json",
     "site_commit": "628006278309c02a1c3e49dce00e43595d925c2e",
@@ -71,9 +73,9 @@
     "entries": 3997,
     "valid": true
   },
-  "report": "scarab-20261126-uplc-turbo.json.gz",
-  "sha256": "15f8ea96f51523ecc92c70900b33ed760d9d54c770404efc232edb9f5a027dc6",
-  "bytes": 340346,
-  "json_sha256": "af454590d02e54892e5089c0f7bf6d0ff0e5da83154887909cbd4c71ef8dd97e",
-  "generated_at": "2026-11-26T01:55:54.885253Z"
+  "report": "scarab-20261201-uplc-turbo.json.gz",
+  "sha256": "c7d3777e5008a6915a63abe7ba145d86255fc827ceae6d9d503e8ec524ceda3c",
+  "bytes": 339453,
+  "json_sha256": "97d7a98b7c8035f2ea30412c2a56b47a4c948d9540591f392ac6cfb4f5c886c1",
+  "generated_at": "2026-12-01T03:14:50.741615Z"
 }

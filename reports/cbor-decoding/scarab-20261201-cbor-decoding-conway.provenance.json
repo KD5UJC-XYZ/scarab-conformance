@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "scenario": "cbor-decoding",
+  "era": "conway",
+  "scarab": {
+    "repository": "KD5UJC-XYZ/scarab",
+    "commit": "fb043f9c5141e6bcffc4dea43cc057750d566814",
+    "dirty": false
+  },
+  "tool": {
+    "main": "xyz.kd5ujc.scarab.ledger.conformance.CborDatasetMain",
+    "arguments": [
+      "/inputs/cbor-dataset-ed6c49a4e273/dataset/conway",
+      "conway",
+      "ed6c49a4e273bb540a26c46d61c011974d0192f6",
+      "fb043f9c5141e6bcffc4dea43cc057750d566814",
+      "/out/report-conway.json"
+    ],
+    "jvm": [
+      "-Xss8m",
+      "-Xmx4g",
+      "--enable-native-access=ALL-UNNAMED",
+      "--sun-misc-unsafe-memory-access=allow",
+      "-XX:+UnlockDiagnosticVMOptions",
+      "-XX:-ReduceAllocationMerges"
+    ],
+    "exit_status": 0
+  },
+  "inputs": [
+    {
+      "name": "site",
+      "kind": "git",
+      "repository": "pragma-org/node-diversity-conformance",
+      "commit": "628006278309c02a1c3e49dce00e43595d925c2e",
+      "paths": [
+        "scenarios"
+      ]
+    },
+    {
+      "name": "cbor-dataset",
+      "kind": "git",
+      "repository": "r2rationality/cardano-cbor-dataset",
+      "commit": "ed6c49a4e273bb540a26c46d61c011974d0192f6",
+      "paths": [
+        "dataset/conway",
+        "dataset/dijkstra",
+        "dataset/normalization"
+      ]
+    }
+  ],
+  "environment": {
+    "image": "scarab-jdk:local",
+    "image_id": "sha256:e56bd3b2438f9f97cb976a12a45245459ae2768769ff3f17a200b9d992564d23",
+    "java": "openjdk version \"25.0.4.1\" 2026-08-18 LTS",
+    "docker": "28.0.4",
+    "python": "3.12.3",
+    "runner": "github-actions",
+    "cpu": {
+      "model": "AMD EPYC 9V74 80-Core Processor",
+      "logical_cpus": 4,
+      "available_cpus": 3,
+      "quota_cpus": 3.0
+    },
+    "limits": {
+      "cpus": "3",
+      "memory": "8g"
+    }
+  },
+  "timings_seconds": {
+    "build": 414.2,
+    "fetch": 21.5,
+    "run": 12.6
+  },
+  "started_at": "2026-12-01T03:14:41Z",
+  "finished_at": "2026-12-01T03:15:15Z",
+  "validation": {
+    "schema": "scenarios/cbor-decoding/schema.json",
+    "site_commit": "628006278309c02a1c3e49dce00e43595d925c2e",
+    "schema_errors": 0,
+    "checks": [],
+    "entries": 43434,
+    "valid": true
+  },
+  "report": "scarab-20261201-cbor-decoding-conway.json.gz",
+  "sha256": "0a8d8a3f61e1bed0fdf9fe8c0e8bf2ded1ef99aa8a447ab05a89502e076968f6",
+  "bytes": 575060,
+  "json_sha256": "1399f12a9855f9106c08d0044bb090c7997492fc5f6bd96ea46eddd34ca45936",
+  "generated_at": 1796094915252
+}

@@ -26,8 +26,8 @@ Ratios are shown as the site shows them, cut to two decimals.
 | `cbor-decoding`, Dijkstra | 39,309 | 40,437 | 97.21% | no |
 | `ledger-rules` | 368 | 368 | 100% | yes |
 | `uplc-conformance` | 1,063 | 1,064 | 99.90% | yes |
-| `uplc-turbo` | 3,993 | 3,997 | 99.89% | yes |
-| **Overall** | | | **99.88%** | |
+| `uplc-turbo` | 3,996 | 3,997 | 99.97% | yes |
+| **Overall** | | | **99.90%** | |
 
 - `cbor-decoding`: a sample is met when it decodes as the dataset expects.
   The site scores a node by its Conway report, or by another era's when it has no Conway report it can read.
@@ -45,8 +45,8 @@ Ratios are shown as the site shows them, cut to two decimals.
 
 | Report | Date (UTC) | Scarab commit | sha256 of the file |
 |---|---|---|---|
-| [`cbor-decoding-conway`](latest/cbor-decoding-conway.json.gz) | 2026-11-26 | [`5adbb7e95`](https://github.com/KD5UJC-XYZ/scarab/commit/5adbb7e9594f67bf29aea69a07b8d19346d5addd) | `77d79ca1dfc5b510` |
-| [`cbor-decoding-dijkstra`](latest/cbor-decoding-dijkstra.json.gz) | 2026-11-26 | [`5adbb7e95`](https://github.com/KD5UJC-XYZ/scarab/commit/5adbb7e9594f67bf29aea69a07b8d19346d5addd) | `99fda71ccadcb815` |
-| [`ledger-rules`](latest/ledger-rules.json.gz) | 2026-11-26 | [`5adbb7e95`](https://github.com/KD5UJC-XYZ/scarab/commit/5adbb7e9594f67bf29aea69a07b8d19346d5addd) | `588ef6187c6195bc` |
-| [`uplc-conformance`](latest/uplc-conformance.json.gz) | 2026-11-26 | [`5adbb7e95`](https://github.com/KD5UJC-XYZ/scarab/commit/5adbb7e9594f67bf29aea69a07b8d19346d5addd) | `c1e3cd0cac0e7c08` |
-| [`uplc-turbo`](latest/uplc-turbo.json.gz) | 2026-11-26 | [`5adbb7e95`](https://github.com/KD5UJC-XYZ/scarab/commit/5adbb7e9594f67bf29aea69a07b8d19346d5addd) | `15f8ea96f51523ec` |
+| [`cbor-decoding-conway`](latest/cbor-decoding-conway.json.gz) | 2026-12-01 | [`fb043f9c5`](https://github.com/KD5UJC-XYZ/scarab/commit/fb043f9c5141e6bcffc4dea43cc057750d566814) | `0a8d8a3f61e1bed0` |
+| [`cbor-decoding-dijkstra`](latest/cbor-decoding-dijkstra.json.gz) | 2026-12-01 | [`fb043f9c5`](https://github.com/KD5UJC-XYZ/scarab/commit/fb043f9c5141e6bcffc4dea43cc057750d566814) | `f080387695cdfefa` |
+| [`ledger-rules`](latest/ledger-rules.json.gz) | 2026-12-01 | [`fb043f9c5`](https://github.com/KD5UJC-XYZ/scarab/commit/fb043f9c5141e6bcffc4dea43cc057750d566814) | `7b00c96d57698da2` |
+| [`uplc-conformance`](latest/uplc-conformance.json.gz) | 2026-12-01 | [`fb043f9c5`](https://github.com/KD5UJC-XYZ/scarab/commit/fb043f9c5141e6bcffc4dea43cc057750d566814) | `cce88e7d99642917` |
+| [`uplc-turbo`](latest/uplc-turbo.json.gz) | 2026-12-01 | [`fb043f9c5`](https://github.com/KD5UJC-XYZ/scarab/commit/fb043f9c5141e6bcffc4dea43cc057750d566814) | `c7d3777e5008a691` |
