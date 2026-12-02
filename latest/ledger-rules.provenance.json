@@ -4,7 +4,7 @@
   "era": null,
   "scarab": {
     "repository": "KD5UJC-XYZ/scarab",
-    "commit": "fb043f9c5141e6bcffc4dea43cc057750d566814",
+    "commit": "1b6c39e2987aa30616cb27090a09f6fb5f290873",
     "dirty": false
   },
   "tool": {
@@ -56,13 +56,13 @@
   ],
   "environment": {
     "image": "scarab-jdk:local",
-    "image_id": "sha256:e56bd3b2438f9f97cb976a12a45245459ae2768769ff3f17a200b9d992564d23",
+    "image_id": "sha256:69ac69b54d6b989100942a821068a5aaebd057fd34a665b288ef707e3d6b5a5a",
     "java": "openjdk version \"25.0.4.1\" 2026-08-18 LTS",
     "docker": "28.0.4",
     "python": "3.12.3",
     "runner": "github-actions",
     "cpu": {
-      "model": "AMD EPYC 9V74 80-Core Processor",
+      "model": "Intel(R) Xeon(R) 6975P-C",
       "logical_cpus": 4,
       "available_cpus": 3,
       "quota_cpus": 3.0
@@ -73,12 +73,12 @@
     }
   },
   "timings_seconds": {
-    "build": 414.2,
-    "fetch": 1.1,
-    "run": 4.6
+    "build": 379.3,
+    "fetch": 1.9,
+    "run": 4.0
   },
-  "started_at": "2026-12-01T03:14:31Z",
-  "finished_at": "2026-12-01T03:14:36Z",
+  "started_at": "2026-12-02T00:11:48Z",
+  "finished_at": "2026-12-02T00:11:54Z",
   "validation": {
     "schema": "scenarios/ledger-rules/schema.json",
     "site_commit": "628006278309c02a1c3e49dce00e43595d925c2e",
@@ -87,9 +87,9 @@
     "entries": 368,
     "valid": true
   },
-  "report": "scarab-20261201-ledger-rules.json.gz",
-  "sha256": "7b00c96d57698da2222bc20f0fca93a8a4c878f19800d231461e2821998f1f87",
-  "bytes": 2400,
-  "json_sha256": "c3c06c75511971dc1f9a84f9213fa69e70ce6a3ac960e029b19c1a7b3f3f2bd8",
-  "generated_at": "2026-12-01T03:14:36.460510Z"
+  "report": "scarab-20261202-ledger-rules.json.gz",
+  "sha256": "c090e6195bcb72bd7084c852709c1856969fbcfd6b89df65bc855ee2445c1175",
+  "bytes": 2399,
+  "json_sha256": "c56d8e79426e689ad75ecf7f705cf39004398491c0bc70e9c0120798b3c7c1ae",
+  "generated_at": "2026-12-02T00:11:53.814902Z"
 }

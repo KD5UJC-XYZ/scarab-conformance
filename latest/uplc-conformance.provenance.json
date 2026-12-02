@@ -4,7 +4,7 @@
   "era": null,
   "scarab": {
     "repository": "KD5UJC-XYZ/scarab",
-    "commit": "fb043f9c5141e6bcffc4dea43cc057750d566814",
+    "commit": "1b6c39e2987aa30616cb27090a09f6fb5f290873",
     "dirty": false
   },
   "tool": {
@@ -43,13 +43,13 @@
   ],
   "environment": {
     "image": "scarab-jdk:local",
-    "image_id": "sha256:e56bd3b2438f9f97cb976a12a45245459ae2768769ff3f17a200b9d992564d23",
+    "image_id": "sha256:69ac69b54d6b989100942a821068a5aaebd057fd34a665b288ef707e3d6b5a5a",
     "java": "openjdk version \"25.0.4.1\" 2026-08-18 LTS",
     "docker": "28.0.4",
     "python": "3.12.3",
     "runner": "github-actions",
     "cpu": {
-      "model": "AMD EPYC 9V74 80-Core Processor",
+      "model": "Intel(R) Xeon(R) 6975P-C",
       "logical_cpus": 4,
       "available_cpus": 3,
       "quota_cpus": 3.0
@@ -60,12 +60,12 @@
     }
   },
   "timings_seconds": {
-    "build": 414.2,
-    "fetch": 1.4,
-    "run": 3.3
+    "build": 379.3,
+    "fetch": 1.3,
+    "run": 2.9
   },
-  "started_at": "2026-12-01T03:14:36Z",
-  "finished_at": "2026-12-01T03:14:41Z",
+  "started_at": "2026-12-02T00:11:54Z",
+  "finished_at": "2026-12-02T00:11:58Z",
   "validation": {
     "schema": "scenarios/uplc-conformance/schema.json",
     "site_commit": "628006278309c02a1c3e49dce00e43595d925c2e",
@@ -74,9 +74,9 @@
     "entries": 1064,
     "valid": true
   },
-  "report": "scarab-20261201-uplc-conformance.json.gz",
-  "sha256": "cce88e7d996429175f64b121d59167e69e76ef4c08fa009ed86965d4afe10676",
+  "report": "scarab-20261202-uplc-conformance.json.gz",
+  "sha256": "ec004691c01ab4cafab713c02960537819f51531b6417844a56888edca7f25a5",
   "bytes": 23249,
-  "json_sha256": "46ba7dfd3d11f82e5e9faf90c930638b1f5e5f8bbfcc2e7ab9a5391c60422548",
-  "generated_at": "2026-12-01T03:14:41.419529Z"
+  "json_sha256": "eef6ba083cc3be17cc2cd7bd64033be9070ad75855953f849c7e3359043796d1",
+  "generated_at": "2026-12-02T00:11:58.096323Z"
 }

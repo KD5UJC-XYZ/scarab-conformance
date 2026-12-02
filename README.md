@@ -45,8 +45,8 @@ Ratios are shown as the site shows them, cut to two decimals.
 
 | Report | Date (UTC) | Scarab commit | sha256 of the file |
 |---|---|---|---|
-| [`cbor-decoding-conway`](latest/cbor-decoding-conway.json.gz) | 2026-12-01 | [`fb043f9c5`](https://github.com/KD5UJC-XYZ/scarab/commit/fb043f9c5141e6bcffc4dea43cc057750d566814) | `0a8d8a3f61e1bed0` |
-| [`cbor-decoding-dijkstra`](latest/cbor-decoding-dijkstra.json.gz) | 2026-12-01 | [`fb043f9c5`](https://github.com/KD5UJC-XYZ/scarab/commit/fb043f9c5141e6bcffc4dea43cc057750d566814) | `f080387695cdfefa` |
-| [`ledger-rules`](latest/ledger-rules.json.gz) | 2026-12-01 | [`fb043f9c5`](https://github.com/KD5UJC-XYZ/scarab/commit/fb043f9c5141e6bcffc4dea43cc057750d566814) | `7b00c96d57698da2` |
-| [`uplc-conformance`](latest/uplc-conformance.json.gz) | 2026-12-01 | [`fb043f9c5`](https://github.com/KD5UJC-XYZ/scarab/commit/fb043f9c5141e6bcffc4dea43cc057750d566814) | `cce88e7d99642917` |
+| [`cbor-decoding-conway`](latest/cbor-decoding-conway.json.gz) | 2026-12-02 | [`1b6c39e29`](https://github.com/KD5UJC-XYZ/scarab/commit/1b6c39e2987aa30616cb27090a09f6fb5f290873) | `b1c502bccc5d2d88` |
+| [`cbor-decoding-dijkstra`](latest/cbor-decoding-dijkstra.json.gz) | 2026-12-02 | [`1b6c39e29`](https://github.com/KD5UJC-XYZ/scarab/commit/1b6c39e2987aa30616cb27090a09f6fb5f290873) | `da2888d864710447` |
+| [`ledger-rules`](latest/ledger-rules.json.gz) | 2026-12-02 | [`1b6c39e29`](https://github.com/KD5UJC-XYZ/scarab/commit/1b6c39e2987aa30616cb27090a09f6fb5f290873) | `c090e6195bcb72bd` |
+| [`uplc-conformance`](latest/uplc-conformance.json.gz) | 2026-12-02 | [`1b6c39e29`](https://github.com/KD5UJC-XYZ/scarab/commit/1b6c39e2987aa30616cb27090a09f6fb5f290873) | `ec004691c01ab4ca` |
 | [`uplc-turbo`](latest/uplc-turbo.json.gz) | 2026-12-01 | [`fb043f9c5`](https://github.com/KD5UJC-XYZ/scarab/commit/fb043f9c5141e6bcffc4dea43cc057750d566814) | `c7d3777e5008a691` |

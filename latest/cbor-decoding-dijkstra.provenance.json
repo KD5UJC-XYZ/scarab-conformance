@@ -4,7 +4,7 @@
   "era": "dijkstra",
   "scarab": {
     "repository": "KD5UJC-XYZ/scarab",
-    "commit": "fb043f9c5141e6bcffc4dea43cc057750d566814",
+    "commit": "1b6c39e2987aa30616cb27090a09f6fb5f290873",
     "dirty": false
   },
   "tool": {
@@ -13,7 +13,7 @@
       "/inputs/cbor-dataset-ed6c49a4e273/dataset/dijkstra",
       "dijkstra",
       "ed6c49a4e273bb540a26c46d61c011974d0192f6",
-      "fb043f9c5141e6bcffc4dea43cc057750d566814",
+      "1b6c39e2987aa30616cb27090a09f6fb5f290873",
       "/out/report-dijkstra.json"
     ],
     "jvm": [
@@ -50,13 +50,13 @@
   ],
   "environment": {
     "image": "scarab-jdk:local",
-    "image_id": "sha256:e56bd3b2438f9f97cb976a12a45245459ae2768769ff3f17a200b9d992564d23",
+    "image_id": "sha256:69ac69b54d6b989100942a821068a5aaebd057fd34a665b288ef707e3d6b5a5a",
     "java": "openjdk version \"25.0.4.1\" 2026-08-18 LTS",
     "docker": "28.0.4",
     "python": "3.12.3",
     "runner": "github-actions",
     "cpu": {
-      "model": "AMD EPYC 9V74 80-Core Processor",
+      "model": "Intel(R) Xeon(R) 6975P-C",
       "logical_cpus": 4,
       "available_cpus": 3,
       "quota_cpus": 3.0
@@ -67,12 +67,12 @@
     }
   },
   "timings_seconds": {
-    "build": 414.2,
-    "fetch": 21.5,
-    "run": 7.2
+    "build": 379.3,
+    "fetch": 26.8,
+    "run": 5.8
   },
-  "started_at": "2026-12-01T03:14:41Z",
-  "finished_at": "2026-12-01T03:15:24Z",
+  "started_at": "2026-12-02T00:11:58Z",
+  "finished_at": "2026-12-02T00:12:42Z",
   "validation": {
     "schema": "scenarios/cbor-decoding/schema.json",
     "site_commit": "628006278309c02a1c3e49dce00e43595d925c2e",
@@ -81,9 +81,9 @@
     "entries": 40437,
     "valid": true
   },
-  "report": "scarab-20261201-cbor-decoding-dijkstra.json.gz",
-  "sha256": "f080387695cdfefaedd0c90ca41b43ce965d350b1abb26d598d37298121465f3",
+  "report": "scarab-20261202-cbor-decoding-dijkstra.json.gz",
+  "sha256": "da2888d864710447f12870bfaffb4fd9fe37b5c764e71c754a242917eacd2c6b",
   "bytes": 534704,
-  "json_sha256": "4e5d40f12c41312bbd95aed751c89d5ac357c5b0f9e153871c1f452911495fb4",
-  "generated_at": 1796094924745
+  "json_sha256": "a9617225b650ced955675049c4f5cbcf96afa1d5c6b985bbda5bb84401825065",
+  "generated_at": 1796170362274
 }
