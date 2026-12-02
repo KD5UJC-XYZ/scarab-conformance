@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "scenario": "uplc-turbo",
+  "era": null,
+  "scarab": {
+    "repository": "KD5UJC-XYZ/scarab",
+    "commit": "1b6c39e2987aa30616cb27090a09f6fb5f290873",
+    "dirty": false
+  },
+  "tool": {
+    "main": "xyz.kd5ujc.scarab.plutus.ndc.UplcTurboMain",
+    "arguments": [
+      "/inputs/uplc-turbo-corpus-821af55e3323",
+      "/out/report.json"
+    ],
+    "jvm": [
+      "-Xms4g",
+      "-Xmx4g",
+      "--enable-native-access=ALL-UNNAMED",
+      "--sun-misc-unsafe-memory-access=allow",
+      "-XX:+UnlockDiagnosticVMOptions",
+      "-XX:-ReduceAllocationMerges"
+    ],
+    "exit_status": 0
+  },
+  "inputs": [
+    {
+      "name": "site",
+      "kind": "git",
+      "repository": "pragma-org/node-diversity-conformance",
+      "commit": "628006278309c02a1c3e49dce00e43595d925c2e",
+      "paths": [
+        "scenarios"
+      ]
+    },
+    {
+      "name": "uplc-turbo-corpus",
+      "kind": "tarball",
+      "url": "https://pub-2239d82d9a074482b2eb2c886191cb4e.r2.dev/turbo.tar.zst",
+      "sha256": "821af55e3323c826b5598c964d634b46dd468014834d0e97ebdc5edb0a158576"
+    }
+  ],
+  "environment": {
+    "image": "scarab-jdk:local",
+    "image_id": "sha256:f5e29b58af0a5ad374e122b4b45abb0056c193a57c777486fd43f5bcf6f7b484",
+    "java": "openjdk version \"25.0.4.1\" 2026-08-18 LTS",
+    "docker": "28.0.4",
+    "python": "3.12.3",
+    "runner": "github-actions",
+    "cpu": {
+      "model": "Intel(R) Xeon(R) 6975P-C",
+      "logical_cpus": 4,
+      "available_cpus": 3,
+      "quota_cpus": 3.0
+    },
+    "limits": {
+      "cpus": "3",
+      "memory": "8g"
+    }
+  },
+  "timings_seconds": {
+    "build": 380.8,
+    "fetch": 1.4,
+    "run": 42.9
+  },
+  "started_at": "2026-12-02T00:21:11Z",
+  "finished_at": "2026-12-02T00:21:56Z",
+  "validation": {
+    "schema": "scenarios/uplc-turbo/schema.json",
+    "site_commit": "628006278309c02a1c3e49dce00e43595d925c2e",
+    "schema_errors": 0,
+    "checks": [],
+    "entries": 3997,
+    "valid": true
+  },
+  "report": "scarab-20261202-uplc-turbo.json.gz",
+  "sha256": "57fa0129798d3a52f38ec256f10a7409235893767edf61952ffab7435f6530ed",
+  "bytes": 339674,
+  "json_sha256": "1c8c44127eb3cce6a7fcd4ea3a197a8a981b201941a4cd33c9a3de88c42c05ab",
+  "generated_at": "2026-12-02T00:21:55.773290Z"
+}

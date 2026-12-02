@@ -26,8 +26,8 @@ Ratios are shown as the site shows them, cut to two decimals.
 | `cbor-decoding`, Dijkstra | 39,309 | 40,437 | 97.21% | no |
 | `ledger-rules` | 368 | 368 | 100% | yes |
 | `uplc-conformance` | 1,063 | 1,064 | 99.90% | yes |
-| `uplc-turbo` | 3,996 | 3,997 | 99.97% | yes |
-| **Overall** | | | **99.90%** | |
+| `uplc-turbo` | 3,995 | 3,997 | 99.94% | yes |
+| **Overall** | | | **99.89%** | |
 
 - `cbor-decoding`: a sample is met when it decodes as the dataset expects.
   The site scores a node by its Conway report, or by another era's when it has no Conway report it can read.
@@ -49,4 +49,4 @@ Ratios are shown as the site shows them, cut to two decimals.
 | [`cbor-decoding-dijkstra`](latest/cbor-decoding-dijkstra.json.gz) | 2026-12-02 | [`1b6c39e29`](https://github.com/KD5UJC-XYZ/scarab/commit/1b6c39e2987aa30616cb27090a09f6fb5f290873) | `da2888d864710447` |
 | [`ledger-rules`](latest/ledger-rules.json.gz) | 2026-12-02 | [`1b6c39e29`](https://github.com/KD5UJC-XYZ/scarab/commit/1b6c39e2987aa30616cb27090a09f6fb5f290873) | `c090e6195bcb72bd` |
 | [`uplc-conformance`](latest/uplc-conformance.json.gz) | 2026-12-02 | [`1b6c39e29`](https://github.com/KD5UJC-XYZ/scarab/commit/1b6c39e2987aa30616cb27090a09f6fb5f290873) | `ec004691c01ab4ca` |
-| [`uplc-turbo`](latest/uplc-turbo.json.gz) | 2026-12-01 | [`fb043f9c5`](https://github.com/KD5UJC-XYZ/scarab/commit/fb043f9c5141e6bcffc4dea43cc057750d566814) | `c7d3777e5008a691` |
+| [`uplc-turbo`](latest/uplc-turbo.json.gz) | 2026-12-02 | [`1b6c39e29`](https://github.com/KD5UJC-XYZ/scarab/commit/1b6c39e2987aa30616cb27090a09f6fb5f290873) | `57fa0129798d3a52` |
