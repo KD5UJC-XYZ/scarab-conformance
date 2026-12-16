@@ -1,0 +1,154 @@
+{
+  "families": {
+    "ed25519-byron": {
+      "cases": 2788,
+      "file": "ed25519-byron/cases.jsonl",
+      "oracles": [
+        "byron-donna-11.1.3"
+      ],
+      "outcomes": {
+        "accept": 2337,
+        "malformed": 12,
+        "reject": 439
+      },
+      "sha256": "14ea728d8ceeabe724b139398a14d21344b5b32a5a5d1854d90299aaaf1f3017"
+    },
+    "ed25519-strict": {
+      "cases": 2219,
+      "file": "ed25519-strict/cases.jsonl",
+      "oracles": [
+        "cardano-crypto-class-length-source",
+        "libsodium-vrf-1.0.18-image-11.1.3"
+      ],
+      "outcomes": {
+        "accept": 1121,
+        "malformed": 12,
+        "reject": 1086
+      },
+      "sha256": "077e03e34a70d0d5004e92a4454d8d5bfecce5144e5184acdddaa184777e7e68"
+    },
+    "kes-sum6-keygen": {
+      "cases": 6,
+      "file": "kes-sum6-keygen/cases.jsonl",
+      "oracles": [
+        "cardano-cli-11.1.3-keygen"
+      ],
+      "outcomes": {
+        "accept": 6
+      },
+      "sha256": "d35bc81beeb16a330be3be5bea77b0693940763b336e98eea5fadf39737f22db"
+    },
+    "kes-sum6-verify": {
+      "cases": 9,
+      "file": "kes-sum6-verify/cases.jsonl",
+      "oracles": [
+        "cardano-crypto-class-2.6.0.0-kes"
+      ],
+      "outcomes": {
+        "accept": 6,
+        "reject": 3
+      },
+      "sha256": "d4a71cae7ac00ab9e8bb67fb48d67110f585ce260fb2405d7b2402c4a7ab6e54"
+    },
+    "leader-threshold": {
+      "cases": 490,
+      "file": "leader-threshold/cases.jsonl",
+      "oracles": [
+        "cardano-ledger-f649f975-leader-harness"
+      ],
+      "outcomes": {
+        "accept": 490
+      },
+      "sha256": "78a7396baf6ca46803a60af7f49fff1812bb029e53b1e991a2f7bfa7e67b5551"
+    },
+    "opcert-signature": {
+      "cases": 28,
+      "file": "opcert-signature/cases.jsonl",
+      "oracles": [
+        "opcert-source-libsodium"
+      ],
+      "outcomes": {
+        "accept": 4,
+        "reject": 24
+      },
+      "sha256": "c0cbf412ed9252ce71b65eddfbb45c801cd826dd9a0e0b2032a5d6c5d594aab3"
+    },
+    "praos-vrf-certificate": {
+      "cases": 18,
+      "file": "praos-vrf-certificate/cases.jsonl",
+      "oracles": [
+        "praos-source-blake2b"
+      ],
+      "outcomes": {
+        "accept": 4,
+        "reject": 14
+      },
+      "sha256": "dcae5d6a3a7faffb24b0daf29265938097a2156a8e01e9a247707afaeca776ce"
+    },
+    "praos-vrf-derived": {
+      "cases": 7,
+      "file": "praos-vrf-derived/cases.jsonl",
+      "oracles": [
+        "praos-source-blake2b"
+      ],
+      "outcomes": {
+        "accept": 7
+      },
+      "sha256": "a2eafebb945aee921d2b657f47bc6c640d00cbdfdac7a02338258160b4f27aad"
+    },
+    "praos-vrf-input": {
+      "cases": 15,
+      "file": "praos-vrf-input/cases.jsonl",
+      "oracles": [
+        "praos-source-blake2b"
+      ],
+      "outcomes": {
+        "accept": 15
+      },
+      "sha256": "434d7e35e3ae89da6b344f2de7c493f49cf00a52ed97578956babd5dee598d55"
+    },
+    "vrf-draft03-proof-to-output": {
+      "cases": 105,
+      "file": "vrf-draft03-proof-to-output/cases.jsonl",
+      "oracles": [
+        "libsodium-vrf-1.0.18-image-11.1.3"
+      ],
+      "outcomes": {
+        "accept": 63,
+        "reject": 42
+      },
+      "sha256": "642af8e427aa5e6909f54a4d3c46841884bbda37991573c5c88382477b4cbf0e"
+    },
+    "vrf-draft03-prove": {
+      "cases": 7,
+      "file": "vrf-draft03-prove/cases.jsonl",
+      "oracles": [
+        "libsodium-vrf-1.0.18-image-11.1.3"
+      ],
+      "outcomes": {
+        "accept": 7
+      },
+      "sha256": "41b63f92a65dccf45a1b622f482c89dbc6ebb7b794fe9fd18e848df1f117ef75"
+    },
+    "vrf-draft03-verify": {
+      "cases": 2039,
+      "file": "vrf-draft03-verify/cases.jsonl",
+      "oracles": [
+        "cardano-crypto-class-length-source",
+        "libsodium-vrf-1.0.18-image-11.1.3"
+      ],
+      "outcomes": {
+        "accept": 3,
+        "malformed": 18,
+        "reject": 2018
+      },
+      "sha256": "b7f7db6750b535e06436b9eaf27172c60abc89ba3ffc60c435f272c1504b4cd5"
+    }
+  },
+  "imported_from": {
+    "commit": "4dbb7916140d332d12c2bd23cb9f8974509e4fbd",
+    "repository": "KD5UJC-XYZ/scarab"
+  },
+  "release_library_calls": 4457,
+  "version": "0.1-draft"
+}
