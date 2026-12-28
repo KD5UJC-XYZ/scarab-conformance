@@ -2,16 +2,17 @@
   "schemaVersion": 1,
   "scenario": "uplc-conformance",
   "era": null,
+  "evaluator": "scarab",
   "scarab": {
     "repository": "KD5UJC-XYZ/scarab",
-    "commit": "1b6c39e2987aa30616cb27090a09f6fb5f290873",
+    "commit": "927e8dcde9968fa48cb419d4142ac651d7e2f6aa",
     "dirty": false
   },
   "tool": {
     "main": "xyz.kd5ujc.scarab.plutus.ndc.UplcConformanceMain",
     "arguments": [
       "/inputs/uplc-conformance-corpus-8bd4ad4f9f4c",
-      "/inputs/site-628006278309/scenarios/uplc-conformance/expectations.json",
+      "/inputs/site-03e2ce3a189f/scenarios/uplc-conformance/expectations.json",
       "/out/report.json"
     ],
     "jvm": [
@@ -29,7 +30,7 @@
       "name": "site",
       "kind": "git",
       "repository": "pragma-org/node-diversity-conformance",
-      "commit": "628006278309c02a1c3e49dce00e43595d925c2e",
+      "commit": "03e2ce3a189f702796518987c33a61c91f1c03f5",
       "paths": [
         "scenarios"
       ]
@@ -43,13 +44,13 @@
   ],
   "environment": {
     "image": "scarab-jdk:local",
-    "image_id": "sha256:69ac69b54d6b989100942a821068a5aaebd057fd34a665b288ef707e3d6b5a5a",
+    "image_id": "sha256:e5382b69e7f98004b5bbe462e30d28610a180e2b221619d1807a26ec048a85bf",
     "java": "openjdk version \"25.0.4.1\" 2026-08-18 LTS",
     "docker": "28.0.4",
     "python": "3.12.3",
     "runner": "github-actions",
     "cpu": {
-      "model": "Intel(R) Xeon(R) 6975P-C",
+      "model": "AMD EPYC 9V74 80-Core Processor",
       "logical_cpus": 4,
       "available_cpus": 3,
       "quota_cpus": 3.0
@@ -60,23 +61,23 @@
     }
   },
   "timings_seconds": {
-    "build": 379.3,
-    "fetch": 1.3,
-    "run": 2.9
+    "build": 493.8,
+    "fetch": 2.0,
+    "run": 3.6
   },
-  "started_at": "2026-12-02T00:11:54Z",
-  "finished_at": "2026-12-02T00:11:58Z",
+  "started_at": "2026-12-28T22:23:30Z",
+  "finished_at": "2026-12-28T22:23:36Z",
   "validation": {
     "schema": "scenarios/uplc-conformance/schema.json",
-    "site_commit": "628006278309c02a1c3e49dce00e43595d925c2e",
+    "site_commit": "03e2ce3a189f702796518987c33a61c91f1c03f5",
     "schema_errors": 0,
     "checks": [],
     "entries": 1064,
     "valid": true
   },
-  "report": "scarab-20261202-uplc-conformance.json.gz",
-  "sha256": "ec004691c01ab4cafab713c02960537819f51531b6417844a56888edca7f25a5",
+  "report": "scarab-20261228-uplc-conformance.json.gz",
+  "sha256": "8f8d4add86b096e111d0e591eb8b6894fd6e0a0e3b39405b0a48fc01aa4cd103",
   "bytes": 23249,
-  "json_sha256": "eef6ba083cc3be17cc2cd7bd64033be9070ad75855953f849c7e3359043796d1",
-  "generated_at": "2026-12-02T00:11:58.096323Z"
+  "json_sha256": "c51c89f799b73d233781c090349800788a58d5b78b91111ccfb6058fbbe93f93",
+  "generated_at": "2026-12-28T22:23:36.335352Z"
 }

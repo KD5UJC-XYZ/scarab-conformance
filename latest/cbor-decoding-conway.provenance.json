@@ -2,18 +2,19 @@
   "schemaVersion": 1,
   "scenario": "cbor-decoding",
   "era": "conway",
+  "evaluator": "scarab",
   "scarab": {
     "repository": "KD5UJC-XYZ/scarab",
-    "commit": "1b6c39e2987aa30616cb27090a09f6fb5f290873",
+    "commit": "927e8dcde9968fa48cb419d4142ac651d7e2f6aa",
     "dirty": false
   },
   "tool": {
     "main": "xyz.kd5ujc.scarab.ledger.conformance.CborDatasetMain",
     "arguments": [
-      "/inputs/cbor-dataset-ed6c49a4e273/dataset/conway",
+      "/inputs/cbor-dataset-a5ce5c28c893/dataset/conway",
       "conway",
-      "ed6c49a4e273bb540a26c46d61c011974d0192f6",
-      "1b6c39e2987aa30616cb27090a09f6fb5f290873",
+      "a5ce5c28c8933ba85233d4989c0e3fe51a1d9d17",
+      "927e8dcde9968fa48cb419d4142ac651d7e2f6aa",
       "/out/report-conway.json"
     ],
     "jvm": [
@@ -31,7 +32,7 @@
       "name": "site",
       "kind": "git",
       "repository": "pragma-org/node-diversity-conformance",
-      "commit": "628006278309c02a1c3e49dce00e43595d925c2e",
+      "commit": "03e2ce3a189f702796518987c33a61c91f1c03f5",
       "paths": [
         "scenarios"
       ]
@@ -40,7 +41,7 @@
       "name": "cbor-dataset",
       "kind": "git",
       "repository": "r2rationality/cardano-cbor-dataset",
-      "commit": "ed6c49a4e273bb540a26c46d61c011974d0192f6",
+      "commit": "a5ce5c28c8933ba85233d4989c0e3fe51a1d9d17",
       "paths": [
         "dataset/conway",
         "dataset/dijkstra",
@@ -50,13 +51,13 @@
   ],
   "environment": {
     "image": "scarab-jdk:local",
-    "image_id": "sha256:69ac69b54d6b989100942a821068a5aaebd057fd34a665b288ef707e3d6b5a5a",
+    "image_id": "sha256:e5382b69e7f98004b5bbe462e30d28610a180e2b221619d1807a26ec048a85bf",
     "java": "openjdk version \"25.0.4.1\" 2026-08-18 LTS",
     "docker": "28.0.4",
     "python": "3.12.3",
     "runner": "github-actions",
     "cpu": {
-      "model": "Intel(R) Xeon(R) 6975P-C",
+      "model": "AMD EPYC 9V74 80-Core Processor",
       "logical_cpus": 4,
       "available_cpus": 3,
       "quota_cpus": 3.0
@@ -67,23 +68,23 @@
     }
   },
   "timings_seconds": {
-    "build": 379.3,
-    "fetch": 26.8,
-    "run": 9.8
+    "build": 493.8,
+    "fetch": 25.2,
+    "run": 13.0
   },
-  "started_at": "2026-12-02T00:11:58Z",
-  "finished_at": "2026-12-02T00:12:34Z",
+  "started_at": "2026-12-28T22:23:36Z",
+  "finished_at": "2026-12-28T22:24:14Z",
   "validation": {
     "schema": "scenarios/cbor-decoding/schema.json",
-    "site_commit": "628006278309c02a1c3e49dce00e43595d925c2e",
+    "site_commit": "03e2ce3a189f702796518987c33a61c91f1c03f5",
     "schema_errors": 0,
     "checks": [],
-    "entries": 43434,
+    "entries": 50644,
     "valid": true
   },
-  "report": "scarab-20261202-cbor-decoding-conway.json.gz",
-  "sha256": "b1c502bccc5d2d88094d3fd4414e1edb2bfbe0d94781a8f5895da926d2caea10",
-  "bytes": 575057,
-  "json_sha256": "24e3452982b31adccb71228a20c221d35103803edb2f7c9248e4597e52ca1d91",
-  "generated_at": 1796170354556
+  "report": "scarab-20261228-cbor-decoding-conway.json.gz",
+  "sha256": "1586c983cacff983528e0eef101eedd7ad861be977d034952d48abba4f7cbb6e",
+  "bytes": 669315,
+  "json_sha256": "dcbd74749f92a9620977cb1ddb3859343e272ce589353c5a49617d8c16c60860",
+  "generated_at": 1798496654383
 }

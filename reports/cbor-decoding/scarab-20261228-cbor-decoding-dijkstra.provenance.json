@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "scenario": "cbor-decoding",
+  "era": "dijkstra",
+  "evaluator": "scarab",
+  "scarab": {
+    "repository": "KD5UJC-XYZ/scarab",
+    "commit": "927e8dcde9968fa48cb419d4142ac651d7e2f6aa",
+    "dirty": false
+  },
+  "tool": {
+    "main": "xyz.kd5ujc.scarab.ledger.conformance.CborDatasetMain",
+    "arguments": [
+      "/inputs/cbor-dataset-a5ce5c28c893/dataset/dijkstra",
+      "dijkstra",
+      "a5ce5c28c8933ba85233d4989c0e3fe51a1d9d17",
+      "927e8dcde9968fa48cb419d4142ac651d7e2f6aa",
+      "/out/report-dijkstra.json"
+    ],
+    "jvm": [
+      "-Xss8m",
+      "-Xmx4g",
+      "--enable-native-access=ALL-UNNAMED",
+      "--sun-misc-unsafe-memory-access=allow",
+      "-XX:+UnlockDiagnosticVMOptions",
+      "-XX:-ReduceAllocationMerges"
+    ],
+    "exit_status": 0
+  },
+  "inputs": [
+    {
+      "name": "site",
+      "kind": "git",
+      "repository": "pragma-org/node-diversity-conformance",
+      "commit": "03e2ce3a189f702796518987c33a61c91f1c03f5",
+      "paths": [
+        "scenarios"
+      ]
+    },
+    {
+      "name": "cbor-dataset",
+      "kind": "git",
+      "repository": "r2rationality/cardano-cbor-dataset",
+      "commit": "a5ce5c28c8933ba85233d4989c0e3fe51a1d9d17",
+      "paths": [
+        "dataset/conway",
+        "dataset/dijkstra",
+        "dataset/normalization"
+      ]
+    }
+  ],
+  "environment": {
+    "image": "scarab-jdk:local",
+    "image_id": "sha256:e5382b69e7f98004b5bbe462e30d28610a180e2b221619d1807a26ec048a85bf",
+    "java": "openjdk version \"25.0.4.1\" 2026-08-18 LTS",
+    "docker": "28.0.4",
+    "python": "3.12.3",
+    "runner": "github-actions",
+    "cpu": {
+      "model": "AMD EPYC 9V74 80-Core Processor",
+      "logical_cpus": 4,
+      "available_cpus": 3,
+      "quota_cpus": 3.0
+    },
+    "limits": {
+      "cpus": "3",
+      "memory": "8g"
+    }
+  },
+  "timings_seconds": {
+    "build": 493.8,
+    "fetch": 25.2,
+    "run": 6.1
+  },
+  "started_at": "2026-12-28T22:23:36Z",
+  "finished_at": "2026-12-28T22:24:23Z",
+  "validation": {
+    "schema": "scenarios/cbor-decoding/schema.json",
+    "site_commit": "03e2ce3a189f702796518987c33a61c91f1c03f5",
+    "schema_errors": 0,
+    "checks": [],
+    "entries": 40437,
+    "valid": true
+  },
+  "report": "scarab-20261228-cbor-decoding-dijkstra.json.gz",
+  "sha256": "5d5f35a04a2fe84e86bb62d9716dd0824e47c23eada6a6a4496607bcf12c74cf",
+  "bytes": 539795,
+  "json_sha256": "731efa883d0a5bea8a4af564970de4c2d6cee005a262da39ba06ce92e740069b",
+  "generated_at": 1798496662926
+}
